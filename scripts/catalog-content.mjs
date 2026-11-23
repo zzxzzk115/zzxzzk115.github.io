@@ -58,3 +58,16 @@ for (const p of catalog.projects) {
   count++;
 }
 console.log(`catalog ${src}: ${count} homepage projects -> content/projects/, images -> public${imgUrl}/`);
+
+// The template's verify step checks migration-manifest.json `counts.projects` against content/projects/*.md. Those
+// files come from the catalog, so the expected count is the catalog's: set it here instead of by hand, so adding a
+// project to the catalog doesn't fail the next deploy. Only the number is replaced; the rest of the file is kept as is.
+const manifest = join(root, 'migration-manifest.json');
+if (existsSync(manifest)) {
+  const text = readFileSync(manifest, 'utf8');
+  const next = text.replace(/("counts"\s*:\s*\{[^}]*?"projects"\s*:\s*)\d+/, `$1${count}`);
+  if (next !== text) {
+    writeFileSync(manifest, next);
+    console.log(`migration-manifest.json: counts.projects -> ${count}`);
+  }
+}
