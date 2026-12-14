@@ -66,6 +66,7 @@ externalLinks:
     href: https://zzxzzk115.github.io/blog/
     icon: solid:book-open
 sectionLabels:
+  news: Milestones
   writing: Posts
   interests: Interests
 projectCategories:
@@ -78,7 +79,8 @@ hero:
 modes:
   academic:
     sidebar: true
-    sections: [research, now, publications, projects, news, cv, writing]
+    sections: [research, publications, news, now, projects, cv, writing]
+    navigation: [research, publications, news, projects, writing]
     showToolkit: false
     sectionTitles:
       now: Current focus
@@ -89,7 +91,7 @@ modes:
     email: zzxzzk115@gmail.com
     address: ""
     photo: https://avatars.githubusercontent.com/u/33739170?v=4
-    sections: [now, projects, interests, writing]
+    sections: [now, news, projects, interests, writing]
     sectionTitles:
       now: Current focus
       projects: Featured Projects
