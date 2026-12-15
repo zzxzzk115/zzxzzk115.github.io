@@ -72,8 +72,7 @@ sectionLabels:
 projectCategories:
   work: Work
   fun: Fun
-publications:
-  reader: true
+pdfReader: true
 banner:
   image: /assets/img/banner/zhang_2026_tvcg_fig1.webp
   alt: Stereo view synthesis from a single image. Left and right views warped from the original and inpainted, beside the original view.
