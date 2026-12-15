@@ -72,6 +72,14 @@ sectionLabels:
 projectCategories:
   work: Work
   fun: Fun
+banner:
+  image: /assets/img/banner/zhang_2026_tvcg_fig1.webp
+  alt: Stereo view synthesis from a single image. Left and right views warped from the original and inpainted, beside the original view.
+  width: 2400
+  height: 791
+  caption: Pixel-wise Viewpoint Warping for Stereo View Synthesis · IEEE TVCG 2026
+  href: /publications/#zhang2026pixel
+  modes: [academic]
 hero:
   enabled: false
   label: ''
