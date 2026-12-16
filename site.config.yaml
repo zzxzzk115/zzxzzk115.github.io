@@ -79,7 +79,7 @@ banner:
   width: 2400
   height: 791
   caption: Pixel-wise Viewpoint Warping for Stereo View Synthesis · IEEE TVCG 2026
-  href: /publications/#zhang2026pixel
+  href: https://zzxzzk115.github.io/pixelwise-viewpoint-warping-project-page/
   modes: [academic]
 hero:
   enabled: false
