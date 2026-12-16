@@ -3,7 +3,7 @@
   "counts": {
     "projects": 30,
     "posts": 2,
-    "news": 2
+    "news": 3
   },
   "notes": [
     "Legacy day values outside the calendar were normalized to month precision.",
@@ -13,7 +13,7 @@
   "migratedCounts": {
     "projects": 7,
     "posts": 2,
-    "news": 2
+    "news": 3
   },
   "legacyPaths": [
     "/",
